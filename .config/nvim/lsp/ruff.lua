@@ -12,34 +12,30 @@ return {
     utils.find_lsp_root_dir(bufnr, on_dir, { "uv.lock", ".venv" })
   end,
   root_markers = { "pyproject.toml", "requirements.txt", ".git" },
-  settings = {
-    -- Complexity (equivalent to --max-complexity)
-    -- lint = {
-    -- 	enable = false,
-    -- },
-
-    -- Line length and complexity
-    line_length = 100,
-    preview = true,
-    hoverProvider = false,
-
-    -- Selected and ignored rules
-    select = {
-      "B", -- flake8-bugbear
-      "C", -- mccabe/complexity
-      "E", -- pycodestyle errors
-      "F", -- pyflakes
-      "W", -- pycodestyle warnings
-      "T4", -- type checking
-      "B9", -- bugbear opinions
-    },
-    ignore = {
-      "E266", -- too many leading '#' for block comment
-      "E501", -- line too long
-      "W503", -- line break before binary operator
-      "E203", -- whitespace before ':'
-      "F401", -- unused imports
-      "F841", -- unused variable
+  init_options = {
+    settings = {
+      configurationPreference = "editorFirst",
+      lineLength = 100,
+      lint = {
+        preview = true,
+        select = {
+          "B", -- flake8-bugbear
+          "C", -- mccabe/complexity
+          "E", -- pycodestyle errors
+          "F", -- pyflakes
+          "W", -- pycodestyle warnings
+          "T4", -- type checking
+          "B9", -- bugbear opinions
+        },
+        ignore = {
+          "C901", -- function too complex
+          "UP007", -- use '|' for type annotations instead of 'Union'
+          "BLE001", -- catch broad 'Exception'
+          "E266", -- too many leading '#' for block comment
+          "E501", -- line too long
+          "E203", -- whitespace before ':'
+        },
+      },
     },
   },
   -- basedpyright = {

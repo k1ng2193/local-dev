@@ -5,7 +5,7 @@ return {
 		local mark = require("harpoon.mark")
 		local ui = require("harpoon.ui")
 
-		vim.keymap.set("n", "<leader>a", function()
+		vim.keymap.set("n", "<C-a>", function()
 			mark.add_file()
 		end, { desc = "Mark File" })
 		vim.keymap.set("n", "<C-e>", ui.toggle_quick_menu, { desc = "Toggle Harpoon Menu" })

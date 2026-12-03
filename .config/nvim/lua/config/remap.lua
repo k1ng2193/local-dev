@@ -1,5 +1,3 @@
-vim.g.mapleader = " "
-
 local dev = require("core.dev")
 local docker = require("core.docker")
 local makeit = require("core.makeit")

@@ -1,3 +1,5 @@
+vim.g.mapleader = " "
+
 vim.opt.nu = true
 vim.opt.relativenumber = true
 
@@ -32,11 +34,9 @@ vim.opt.clipboard = "unnamed,unnamedplus"
 
 vim.opt.cursorline = true
 
-vim.opt.updatetime = 50
+vim.opt.updatetime = 300
 
 vim.opt.colorcolumn = "120"
-
-vim.g.mapleader = " "
 
 vim.opt.backspace = "indent,eol,start"
 
@@ -44,3 +44,8 @@ vim.opt.splitright = true
 vim.opt.splitbelow = true
 
 vim.opt.winborder = "rounded"
+
+-- Claude related opts
+vim.opt.autoread = true -- reload unmodified buffers changed outside nvim
+vim.opt.hidden = true -- keep unsaved buffers around while diffs open
+-- vim.opt.diffopt:append({ "vertical", "algorithm:histogram", "linematch:60" })

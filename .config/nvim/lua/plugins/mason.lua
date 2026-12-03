@@ -29,7 +29,7 @@ return {
 				"shellcheck",
 				"gci",
 				"golines",
-        "codelldb"
+        -- "codelldb"
 			},
 		})
 
